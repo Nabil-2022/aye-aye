@@ -1,0 +1,27 @@
+{
+  "name": "aye-aye-superlatives",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "build:tests": "tsc -p tsconfig.test.json",
+    "e2e": "playwright test",
+    "test": "npm.cmd run build:tests && node --test dist/tests/tests/superlatives/service.test.js dist/tests/tests/superlatives/safety.test.js dist/tests/tests/frontend/render.test.js dist/tests/tests/frontend/share.test.js dist/tests/tests/frontend/analytics.test.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.8",
+    "@types/react": "^19.2.16",
+    "@types/react-dom": "^19.2.3",
+    "next": "^16.2.7",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^22.15.29",
+    "typescript": "^5.8.3"
+  }
+}

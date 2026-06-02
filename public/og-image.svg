@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#fffaf1"/>
+  <circle cx="958" cy="128" r="180" fill="#e7f4ef"/>
+  <circle cx="124" cy="550" r="210" fill="#fff1e8"/>
+  <g transform="translate(92 94)">
+    <circle cx="160" cy="160" r="104" fill="none" stroke="#1d7c76" stroke-width="22"/>
+    <path d="M88 92c-34-48-82-24-88 20 28-23 48-17 70 14" fill="none" stroke="#1d7c76" stroke-width="16" stroke-linecap="round"/>
+    <path d="M232 92c34-48 82-24 88 20-28-23-48-17-70 14" fill="none" stroke="#1d7c76" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="122" cy="150" r="32" fill="#1d7c76"/>
+    <circle cx="198" cy="150" r="32" fill="#1d7c76"/>
+    <path d="M122 143v33M198 143v33" stroke="#fffaf1" stroke-width="13" stroke-linecap="round"/>
+    <circle cx="122" cy="139" r="8" fill="#fffaf1"/>
+    <circle cx="198" cy="139" r="8" fill="#fffaf1"/>
+    <path d="M126 220c24 24 44 24 68 0" fill="none" stroke="#1d7c76" stroke-width="17" stroke-linecap="round"/>
+  </g>
+  <text x="424" y="215" fill="#211f1c" font-family="Arial, Helvetica, sans-serif" font-size="82" font-weight="800">Aye-aye Rooms</text>
+  <text x="428" y="302" fill="#1d7c76" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700">Superlatifs prives de groupe</text>
+  <text x="428" y="376" fill="#746f68" font-family="Arial, Helvetica, sans-serif" font-size="32">Cree une room. Invite ton groupe. Revelez ensemble.</text>
+</svg>
